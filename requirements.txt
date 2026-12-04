@@ -1,0 +1,7 @@
+torch>=2.2
+torchvision>=0.17
+pillow
+numpy
+scikit-learn
+matplotlib
+gradio>=4.0

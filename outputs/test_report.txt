@@ -1,0 +1,17 @@
+Test accuracy: 0.9720
+
+                       precision    recall  f1-score   support
+
+Potato___Early_blight      1.000     0.947     0.973       150
+ Potato___Late_blight      0.949     0.993     0.971       150
+     Potato___healthy      0.957     1.000     0.978        22
+
+             accuracy                          0.972       322
+            macro avg      0.969     0.980     0.974       322
+         weighted avg      0.973     0.972     0.972       322
+
+Confusion matrix (rows = true, cols = predicted):
+['Potato___Early_blight', 'Potato___Late_blight', 'Potato___healthy']
+[[142   8   0]
+ [  0 149   1]
+ [  0   0  22]]
