@@ -111,3 +111,4 @@ The included `outputs/leaf_model.pt` is this demo model. Pretrained models (the 
 - Add Grad-CAM heatmaps to show which part of the leaf the model looked at
 - Export to TensorFlow Lite / ONNX for a mobile app
 - Use object detection (YOLO) to find several leaves in one photo
+# Leaf_disease_detection
